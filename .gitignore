@@ -1,0 +1,46 @@
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Oo]bj/
+[Bb]in/
+Debug*/
+Release*/
+ipch/
+
+# Intermediate files
+*.obj
+*.pdb
+*.idb
+*.pch
+*.ipch
+*.tmp
+*.log
+*.tlog
+*.lastbuildstate
+*.cache
+*.ilk
+
+# Auto-generated files
+*.exe
+*.dll
+*.lib
+*.exp
+
+# Other
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# Ignore generated images or assets if needed
+# *.png
+# *.jpg
