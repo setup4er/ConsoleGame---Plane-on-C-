@@ -8,20 +8,19 @@ A C++ console game with multiple levels and a health system.
 Clear C++
 
 <h2>Project tree </h2>
-```~
-PLANE GAME
-├─ PlaneGame.sln
-├─ Project14
-│  ├─ binds.cpp
-│  ├─ binds.h
-│  ├─ ConsoleFunctions.cpp
-│  ├─ ConsoleFunctions.h
-│  ├─ game.cpp
-│  ├─ game.h
-│  ├─ game_main.cpp
-│  ├─ game_main.h
-│  ├─ Project14.vcxproj
-│  └─ Project14.vcxproj.filters
-└─ README.md
-~~~
+```
+PLANE GAME<br>
+├─ PlaneGame.sln<br>
+├─ Project14<br>
+│  ├─ binds.cpp<br>
+│  ├─ binds.h<br>
+│  ├─ ConsoleFunctions.cpp<br>
+│  ├─ ConsoleFunctions.h<br>
+│  ├─ game.cpp<br>
+│  ├─ game.h<br>
+│  ├─ game_main.cpp<br>
+│  ├─ game_main.h<br>
+│  ├─ Project14.vcxproj<br>
+│  └─ Project14.vcxproj.filters<br>
+└─ README.md<br>
 ```
